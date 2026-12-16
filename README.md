@@ -51,6 +51,3 @@ Engineered alongside a five-member team through structured vulnerability assessm
 - **Authentication & Security:** Google OAuth, bcrypt, Session-Based RBAC
 
 ---
-- GitHub: [@lucasrncd](https://github.com/lucasrncd)  
-- LinkedIn: [Luke Renacido](https://www.linkedin.com/in/luke-renacido/)  
-- Email: lukerenacido@gmail.com
